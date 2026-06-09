@@ -1,5 +1,7 @@
 # Online Voting System
-
+DEVOTHA CHARLES KABATILA
+ 14320039/T.24
+   ICTM_02
 ## Files
 
 - `index.php` - redirects the user to `login.php`
